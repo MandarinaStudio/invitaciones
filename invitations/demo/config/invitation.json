@@ -3,57 +3,59 @@
   "welcomeTitle": "¡Tienes una invitación especial esperándote!",
   "heroTitle": "¡Celebremos el cumpleaños de Mateo!",
   "subtitle": "17 de Octubre • 2:00 PM",
-  "hero": "cover.png",
   "background": "background.webp",
   "music": "music.mp3",
   "eventDate": "2026-10-17T14:00:00",
-
-  "story":{
-
+  "story": {
     "enabled": true,
-
-    "title":"¡Estás Invitado!",
-
-    "text":"Queremos compartir contigo un día muy especial. Nos llenaría de alegría contar con tu presencia para celebrar el cumpleaños de Mateo. A continuación encontrarás todos los detalles para acompañarnos en esta gran aventura."
-
-},
-
+    "subtitle": "",
+    "title": "¡Estás Invitado!",
+    "text": "Queremos compartir contigo un día muy especial. Nos llenaría de alegría contar con tu presencia para celebrar el cumpleaños de Mateo. A continuación encontrarás todos los detalles para acompañarnos en esta gran aventura."
+  },
   "venue": {
+    "enabled": true,
+    "sectionTitle": "Lugar del Evento",
     "name": "Finca Sanchez",
     "address": "Platanares, Moravia",
     "maps": "https://ul.waze.com/ul?ll=10.00311711%2C-84.00749445&navigate=yes&zoom=17&utm_campaign=waze_website&utm_source=waze_website&utm_medium=lm_share_location"
   },
   "dressCode": {
+    "enabled": true,
+    "sectionTitle": "Dress Code",
     "title": "Formal",
     "description": "Te esperamos con tu mejor atuendo para celebrar juntos este día."
   },
-  "activities": ["Inflable", "Pintacaritas", "Pizza", "Piñata", "Pastel"],
-
+  "activities": {
+    "enabled": true,
+    "sectionTitle": "¡Diversión garantizada!",
+    "items": ["Inflable", "Pintacaritas", "Pizza", "Piñata", "Pastel"]
+  },
   "rsvp": {
+    "enabled": true,
+    "sectionTitle": "Confirma tu asistencia",
     "phone": "50688888888",
-
     "message": "¡Hola! Confirmo mi asistencia al cumpleaños."
   },
   "gallery": {
     "enabled": true,
-
-    "title": "Momentos especiales",
-
+    "sectionTitle": "Momentos especiales",
     "subtitle": "Así hemos disfrutado juntos.",
-
     "autoplay": true,
-
     "delay": 3500,
     "layout": "portrait",
     "loop": true,
-
     "images": ["gallery1.jpg", "gallery2.jpg", "gallery3.jpg", "gallery4.jpg"]
   },
   "gift": {
     "enabled": true,
-    "title": "Mesa de Regalos",
+    "sectionTitle": "Mesa de Regalos",
     "subtitle": "Tu presencia es nuestro mejor regalo, pero si deseas tener un detalle con nosotros puedes hacerlo aquí.",
     "buttonText": "Ver opciones",
     "url": "https://www.amazon.com/"
-}
+  },
+  "eventFooter": {
+    "enabled": true,
+    "sectionTitle": "¡Te esperamos!",
+    "subtitle": "Gracias por ser parte de este día tan especial."
+  }
 }

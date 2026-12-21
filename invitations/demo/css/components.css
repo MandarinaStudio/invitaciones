@@ -1,0 +1,862 @@
+.overlay {
+  width: 100%;
+  height: 100%;
+
+  padding: clamp(2rem, 8vh, 5rem) 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  gap: 20px;
+}
+
+.overlay h1 {
+  max-width: min(900px, 100%);
+
+  font-size: clamp(1.9rem, 5vw, 3rem);
+  line-height: 1.1;
+
+  color: #fff;
+  text-align: center;
+
+  text-shadow: 0 3px 18px rgba(0, 0, 0, .55);
+
+  overflow-wrap: anywhere;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+
+  color: #fff;
+  text-align: center;
+
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .55);
+}
+
+
+/*==================================
+WELCOME ENVELOPE
+==================================*/
+
+.envelope-container {
+
+  width: clamp(720px, 720vw, 720px);
+
+  aspect-ratio: 1.7;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background:
+    var(--welcome-envelope, transparent)
+    center / contain
+    no-repeat;
+
+  overflow: visible;
+
+}
+
+
+.envelope-container #enterButton {
+
+  position: absolute;
+  left: 50%;
+  bottom: 15px;
+
+  transform: translate(-50%, -50%);
+
+  z-index: 2;
+
+  white-space: nowrap;
+
+  background: #b70000;
+
+  color: #fff;
+
+  border: none;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, .30);
+
+}
+
+
+.envelope-container #enterButton:hover {
+
+  transform:
+    translate(-50%, -50%)
+    scale(1.05);
+
+}
+
+@media (max-width: 480px) {
+
+  .envelope-container {
+
+    width: 200vw;
+
+    max-width: 420px;
+
+  }
+
+  .envelope-container #enterButton {
+
+    padding: 14px 26px;
+
+    font-size: 16px;
+
+  }
+
+}
+
+/*==================================
+TEMA GÓTICO
+==================================*/
+
+body[data-theme="gothic"] .overlay h1,
+body[data-theme="gothic"] .hero-overlay h2,
+body[data-theme="gothic"] .section-title,
+body[data-theme="gothic"] #details h2,
+body[data-theme="gothic"] #dressCode h2,
+body[data-theme="gothic"] .story-card h2,
+body[data-theme="gothic"] .activities h2,
+body[data-theme="gothic"] #giftTitle,
+body[data-theme="gothic"] .footer-content h2 {
+
+  font-family: "Tangerine", cursive;
+
+  font-weight: 700;
+
+  letter-spacing: .03em;
+}
+
+
+body[data-theme="gothic"] .overlay h1,
+body[data-theme="gothic"] .hero-overlay h2 {
+
+  font-size:
+    clamp(3.4rem, 11vw, 6.5rem);
+
+  line-height: .86;
+}
+
+
+body[data-theme="gothic"] .section-title,
+body[data-theme="gothic"] #details h2,
+body[data-theme="gothic"] #dressCode h2,
+body[data-theme="gothic"] .story-card h2,
+body[data-theme="gothic"] .activities h2,
+body[data-theme="gothic"] #giftTitle,
+body[data-theme="gothic"] .footer-content h2 {
+
+  font-size:
+    clamp(3.2rem, 9vw, 5rem);
+
+  line-height: .9;
+}
+
+
+body[data-theme="gothic"] .detail-card h3,
+body[data-theme="gothic"] .activity-card h3 {
+
+  font-family: "Poppins", sans-serif;
+
+  font-weight: 300;
+
+  letter-spacing: normal;
+}
+
+/* Variante manuscrita para invitaciones de boda con el mismo tema oscuro. */
+body[data-theme="gothic"][data-title-font="handwritten"] .overlay h1,
+body[data-theme="gothic"][data-title-font="handwritten"] .hero-overlay h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .section-title,
+body[data-theme="gothic"][data-title-font="handwritten"] #details h2,
+body[data-theme="gothic"][data-title-font="handwritten"] #dressCode h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .story-card h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .activities h2,
+body[data-theme="gothic"][data-title-font="handwritten"] #giftTitle,
+body[data-theme="gothic"][data-title-font="handwritten"] .footer-content h2 {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  letter-spacing: .02em;
+  line-height: 1;
+}
+
+/* Pareja editorial para boda: Lora aporta lectura y contraste a Great Vibes. */
+body[data-theme="gothic"][data-title-font="handwritten"] {
+  font-family: "Lora", Georgia, serif;
+}
+
+body[data-theme="gothic"][data-title-font="handwritten"] .detail-card h3,
+body[data-theme="gothic"][data-title-font="handwritten"] .activity-card h3 {
+  font-family: "Lora", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+body[data-theme="gothic"][data-title-font="handwritten"] button,
+body[data-theme="gothic"][data-title-font="handwritten"] input {
+  font-family: "Poppins", sans-serif;
+}
+
+
+/*==================================
+CONTRASTE TEMA GÓTICO
+==================================*/
+
+body[data-theme="gothic"] h1,
+body[data-theme="gothic"] h2,
+body[data-theme="gothic"] h3 {
+
+  color: #fff !important;
+
+  text-shadow:
+    0 1px 8px
+    rgba(0, 0, 0, .45);
+}
+
+
+body[data-theme="gothic"] .mie-card,
+body[data-theme="gothic"] .footer-content {
+
+  background:
+    rgba(20, 14, 30, .2);
+
+  border-color:
+    rgba(255, 255, 255, .2);
+
+  box-shadow:
+    0 18px 45px
+    rgba(0, 0, 0, .28);
+}
+
+
+body[data-theme="gothic"] .mie-card p,
+body[data-theme="gothic"] .story-card p,
+body[data-theme="gothic"] .section-subtitle,
+body[data-theme="gothic"] .rsvp-text,
+body[data-theme="gothic"] .footer-content p {
+
+  color:
+    rgba(255, 255, 255, .84);
+}
+
+body[data-theme="gothic"] h2 {
+  margin-top: 25px;
+}
+
+/*==================================
+BOTONES
+==================================*/
+
+button {
+
+  border: none;
+
+  padding: 18px 40px;
+
+  border-radius: 999px;
+
+  background: var(--color-primary);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: .3s;
+}
+
+
+button:hover {
+
+  transform: scale(1.05);
+
+}
+
+
+/*==================================
+BOTONES TEMA GÓTICO
+==================================*/
+
+
+
+body[data-theme="gothic"] button,
+body[data-theme="gothic"] .primary-button {
+
+  background: #b70000;
+
+  color: #fff;
+}
+
+
+/*
+  El botón del sobre conserva
+  el aspecto del sobre y utiliza
+  un rojo ligeramente translúcido
+  para mantener visible la imagen.
+*/
+
+body[data-theme="gothic"]
+.envelope-container #enterButton {
+ 
+bottom:15px;
+  background:
+    rgba(183, 0, 0, .88);
+
+
+}
+
+
+/*==================================
+ANIMATIONS
+==================================*/
+
+@keyframes float {
+
+  0% {
+
+    transform: translateY(0);
+
+  }
+
+  50% {
+
+    transform: translateY(12px);
+
+  }
+
+  100% {
+
+    transform: translateY(0);
+
+  }
+
+}
+
+
+@keyframes heroZoom {
+
+  from {
+
+    transform: scale(1);
+
+  }
+
+  to {
+
+    transform: scale(1.08);
+
+  }
+
+}
+
+
+/*==================================
+MUSIC
+==================================*/
+
+.music-button {
+
+  position: absolute;
+
+  top: 25px;
+  right: 25px;
+
+  width: 54px;
+  height: 54px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255,255,255,.25);
+
+  backdrop-filter: blur(10px);
+
+  color: #fff;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+}
+
+
+/*==================================
+COUNTDOWN
+==================================*/
+
+.countdown {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 40px;
+
+  flex-wrap: wrap;
+}
+
+
+.countdown-item {
+
+  width: 90px;
+  height: 90px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(255,255,255,.18);
+
+  backdrop-filter: blur(12px);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+
+
+.countdown-item span {
+
+  font-size: 2rem;
+
+  font-weight: 700;
+
+  color: #fff;
+}
+
+
+.countdown-item small {
+
+  margin-top: 4px;
+
+  color: #fff;
+
+  opacity: .8;
+
+  font-size: .8rem;
+}
+
+
+/*==================================
+LAYOUT
+==================================*/
+
+.container {
+
+  width:
+    min(1100px,90%);
+
+  margin: auto;
+}
+
+
+#details,
+#dressCode,
+#activities {
+
+  display: none;
+
+  padding: 100px 0;
+
+  background: transparent;
+
+  color: #222;
+}
+
+
+
+ h2 .section-title {
+
+  text-align: center;
+
+  margin-bottom: 50px;
+
+  color: #5b4335;
+}
+
+
+/*==================================
+MIE CARD SYSTEM
+==================================*/
+
+.mie-card {
+
+  max-width: 650px;
+
+  margin: auto;
+
+  padding: 40px;
+
+  border-radius: 28px;
+
+  background:
+    rgba(255,255,255,.78);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter:
+    blur(18px);
+
+  border:
+    1px solid
+    rgba(255,255,255,.35);
+
+  box-shadow:
+    0 20px 50px
+    rgba(0,0,0,.08);
+}
+
+
+/*==================================
+DETAILS
+==================================*/
+
+.detail-card h3 {
+
+  font-size: 1.5rem;
+
+  margin-bottom: 15px;
+
+  color: #5b4335;
+}
+
+
+.detail-card p {
+
+  margin-bottom: 30px;
+
+  color: #666;
+}
+
+
+/*==================================
+PRIMARY BUTTON
+==================================*/
+
+.primary-button {
+
+  display: inline-block;
+
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  background: #b70000;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: .3s;
+}
+
+
+.primary-button:hover {
+
+  transform:
+    translateY(-3px);
+}
+
+
+/*==================================
+ACTIVITIES
+==================================*/
+
+.activities-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(180px,1fr)
+    );
+
+  gap: 25px;
+}
+
+
+.activity-card {
+
+  text-align: center;
+
+  padding: 15px;
+
+  border-radius: 18px;
+
+  transition: .3s;
+}
+
+
+.activity-card:hover {
+
+  transform:
+    translateY(-4px)
+    scale(1.03);
+}
+
+
+.activity-card span {
+
+  display: block;
+
+  font-size: 3rem;
+
+  margin-bottom: 15px;
+}
+
+
+.activity-card h3 {
+
+  color: #5b4335;
+
+  font-size: 1.2rem;
+}
+
+
+.hidden-section {
+
+  display: none;
+}
+
+
+
+
+/*==================================
+MUSIC BUTTON
+==================================*/
+
+.music-button {
+
+  width: 54px;
+  height: 54px;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: transparent !important;
+
+  color: #fff;
+
+  font-size: 24px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: none;
+
+  backdrop-filter: none;
+
+  -webkit-backdrop-filter: none;
+
+  cursor: pointer;
+
+  transition: transform .3s ease;
+
+}
+
+
+.music-button:hover {
+
+  background: transparent !important;
+
+  transform: scale(1.1);
+
+}
+
+/*==================================
+EVENT CLOSING CARD
+==================================*/
+
+.event-closing-card {
+
+  text-align: center;
+
+}
+
+
+.event-closing-card .footer-icon {
+
+  display: block;
+
+  margin-bottom: 15px;
+
+}
+
+
+.event-closing-card h2 {
+
+  margin-bottom: 15px;
+
+}
+
+
+.event-closing-card > p {
+
+  margin-bottom: 30px;
+
+}
+
+
+.event-footer-details {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+
+}
+
+
+.event-footer-details p {
+
+  margin: 0;
+
+  text-transform: capitalize;
+
+}
+
+
+.event-footer-details .primary-button {
+
+  margin-top: 20px;
+
+}
+
+
+/*==================================
+image 1 and image 2
+==================================*/
+
+#image1,
+#image2 {display:none;
+
+  padding: 100px 0;
+
+
+  color: #222;
+
+}
+
+/*==================================
+MANDARINA DESIGN FOOTER
+==================================*/
+
+footer {
+    display: none;
+     padding: 50px 20px;
+}
+
+
+footer.visible {
+
+    display: block;
+
+    animation: footerReveal .8s ease forwards;
+
+}
+
+
+@keyframes footerReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+footer .footer-content {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 5px;
+
+}
+
+
+footer .footer-content p {
+
+  margin: 0;
+
+  font-size: .8rem;
+
+  color:
+    rgba(255,255,255,.55);
+
+}
+
+
+footer .footer-content a {
+
+  color: #fff;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: opacity .3s ease;
+
+}
+
+
+footer .footer-content a:hover {
+
+  opacity: .75;
+
+}
+
+
+footer .footer-content span {
+
+  font-size: .75rem;
+
+  color:
+    rgba(255,255,255,.5);
+
+}

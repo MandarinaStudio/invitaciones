@@ -103,6 +103,26 @@ DETAILS
 
 }
 
+.venues-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+
+    gap: 24px;
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+.venue-card {
+
+    width: 100%;
+
+}
+
 .detail-card h3{
 
     font-size:1.6rem;

@@ -1,0 +1,117 @@
+{
+  "theme": "gothic",
+  "titleFont": "handwritten",
+
+  "title": "Dania y Christopher - Por Siempre",
+
+  "welcomeTitle": "¡Estás Invitado!",
+
+  "heroTitle": "Encontré al amor de mi vida; lo abracé y no lo solté. Cantares 3:4",
+
+  "subtitle": "07 de Febrero 2027 • 1:00 PM",
+
+  "envelope": "envelope.png",
+
+  "background": "background.png",
+
+  "sectionBackgrounds": {
+    "welcome": "cover.jpg",
+    "hero": "hero.jpg",
+    "story": "story.jpg",
+    "details": "story.jpg",
+    "dressCode": "story.jpg",
+    "activities": "story.jpg",
+    "rsvp": "story.jpg",
+    "gallery": "story.jpg",
+    "gift": "story.jpg",
+    "eventFooter": "story.jpg"
+  },
+
+  "music": "music.mp3",
+
+  "eventDate": "2027-02-07T13:00:00",
+
+  "story": {
+    "subtitle": "Con la bendición de Dios, comenzamos una nueva historia juntos.",
+
+    "title": "Dania y Christopher",
+
+    "text": "Estaremos encantados de contar con tu presencia en este día tan especial para nosotros. ¡Esperamos verte allí!"
+  },
+
+  "venue": {
+    "enabled": true,
+    "sectionTitle": "Lugar del Evento",
+    "locations": [
+      {
+        "title": "Boda Religiosa",
+        "address": "Iglesia de Platanares de Moravia",
+        "maps": "https://ul.waze.com/ul?venue_id=180879460.1808663528.445026&overview=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location",
+        "buttonText": "Cómo llegar"
+      },
+      {
+        "title": "Recepción",
+        "address": "Finca Sanchez, Platanares de Moravia",
+        "maps": "https://ul.waze.com/ul?ll=10.00311711%2C-84.00749445&navigate=yes&zoom=17&utm_campaign=waze_website&utm_source=waze_website&utm_medium=lm_share_location",
+        "buttonText": "Cómo llegar"
+      }
+    ]
+  },
+
+  "dressCode": {
+    "enabled": true,
+    "sectionTitle": "Dress Code",
+    "title": "Semiformal",
+
+    "description": "Nos reservamos el color blanco."
+  },
+
+  "activities": {
+    "enabled": false,
+    "sectionTitle": "¡Diversión garantizada!",
+
+    "items": ["Inflable", "Pintacaritas", "Pizza", "Piñata", "Pastel"]
+  },
+
+  "rsvp": {
+    "enabled": true,
+    "sectionTitle": "Confirma tu asistencia",
+    "phone": "50685934268",
+
+    "message": "¡Hola! Confirmo mi asistencia al matrimonio."
+  },
+
+  "gallery": {
+    "enabled": false,
+    "sectionTitle": "Momentos especiales",
+    "subtitle": "Así hemos disfrutado juntos.",
+
+    "autoplay": true,
+
+    "delay": 3500,
+
+    "layout": "portrait",
+
+    "loop": true,
+
+    "images": ["gallery1.jpg", "gallery2.jpg", "gallery3.jpg", "gallery4.jpg"]
+  },
+
+  "gift": {
+    "enabled": true,
+    "sectionTitle": "Obsequios",
+    "subtitle": "Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, tendremos sobres disponibles junto a una cajita para depositarlos durante la celebración."
+  },
+
+  "eventFooter": {
+    "enabled": true,
+    "sectionTitle": "¡Te esperamos!",
+
+    "subtitle": "Gracias por ser parte de este día tan especial."
+  },
+
+  "imageSections": {
+
+    "image2": "image2.jpg"
+  }
+}

@@ -175,6 +175,39 @@ body[data-theme="gothic"] .activity-card h3 {
   letter-spacing: normal;
 }
 
+/* Variante manuscrita para invitaciones de boda con el mismo tema oscuro. */
+body[data-theme="gothic"][data-title-font="handwritten"] .overlay h1,
+body[data-theme="gothic"][data-title-font="handwritten"] .hero-overlay h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .section-title,
+body[data-theme="gothic"][data-title-font="handwritten"] #details h2,
+body[data-theme="gothic"][data-title-font="handwritten"] #dressCode h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .story-card h2,
+body[data-theme="gothic"][data-title-font="handwritten"] .activities h2,
+body[data-theme="gothic"][data-title-font="handwritten"] #giftTitle,
+body[data-theme="gothic"][data-title-font="handwritten"] .footer-content h2 {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  letter-spacing: .02em;
+  line-height: 1;
+}
+
+/* Pareja editorial para boda: Lora aporta lectura y contraste a Great Vibes. */
+body[data-theme="gothic"][data-title-font="handwritten"] {
+  font-family: "Lora", Georgia, serif;
+}
+
+body[data-theme="gothic"][data-title-font="handwritten"] .detail-card h3,
+body[data-theme="gothic"][data-title-font="handwritten"] .activity-card h3 {
+  font-family: "Lora", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+body[data-theme="gothic"][data-title-font="handwritten"] button,
+body[data-theme="gothic"][data-title-font="handwritten"] input {
+  font-family: "Poppins", sans-serif;
+}
+
 
 /*==================================
 CONTRASTE TEMA GÓTICO
