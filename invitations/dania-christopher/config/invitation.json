@@ -4,7 +4,7 @@
 
   "title": "Dania y Christopher - Por Siempre",
 
-  "welcomeTitle": "¡Estás Invitado!",
+  "welcomeTitle": "¡Estás invitado a nuestra boda!",
 
   "heroTitle": "Encontré al amor de mi vida; lo abracé y no lo solté. Cantares 3:4",
 
@@ -18,7 +18,6 @@
     "welcome": "cover.jpg",
     "hero": "hero.jpg",
     "story": "story.jpg"
-    
   },
 
   "music": "music.mp3",
@@ -112,7 +111,6 @@
   },
 
   "imageSections": {
-
     "image2": "image2.jpg"
   }
 }
