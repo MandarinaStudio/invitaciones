@@ -632,18 +632,14 @@ CIERRE
   }
 
   .schedule-icon {
-    width: 32%;
-    padding: 10px;
+    width: 42%;
+    padding: 10px 20px 10px 0px;
   }
 
-  .schedule-icon svg {
-    width: 65px;
-    height: 65px;
-  }
+ 
 
   .schedule-info {
-    padding-left: 22px;
-    padding-right: 5px;
+        padding: 15px 15px 15px 25px
   }
 
   .schedule-info strong {
