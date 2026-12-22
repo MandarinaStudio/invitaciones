@@ -19,6 +19,7 @@
     "hero": "hero.jpg",
     "story": "story.jpg",
     "details": "story.jpg",
+      "schedules": "story.jpg",
     "dressCode": "story.jpg",
     "activities": "story.jpg",
     "rsvp": "story.jpg",
@@ -58,12 +59,18 @@
     ]
   },
 
+  "schedules": {
+    "enabled": true,
+    "sectionTitle": "Programa del Día",
+    "title": "hola hola",
+    "description": "Nos reservamos el color blanco."
+  },
+
   "dressCode": {
     "enabled": true,
     "sectionTitle": "Dress Code",
-    "title": "Semiformal",
-
-    "description": "Nos reservamos el color blanco."
+    "title": "Semi-formal",
+    "description": "Reservamos el color blanco para la pareja."
   },
 
   "activities": {
@@ -100,6 +107,7 @@
   "gift": {
     "enabled": true,
     "sectionTitle": "Obsequios",
+    "sectionHead": "Lluvia de Sobres",
     "subtitle": "Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, tendremos sobres disponibles junto a una cajita para depositarlos durante la celebración."
   },
 

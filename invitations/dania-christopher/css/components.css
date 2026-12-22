@@ -127,6 +127,7 @@ body[data-theme="gothic"] .hero-overlay h2,
 body[data-theme="gothic"] .section-title,
 body[data-theme="gothic"] #details h2,
 body[data-theme="gothic"] #dressCode h2,
+body[data-theme="gothic"] #schedules h2,
 body[data-theme="gothic"] .story-card h2,
 body[data-theme="gothic"] .activities h2,
 body[data-theme="gothic"] #giftTitle,
@@ -153,6 +154,7 @@ body[data-theme="gothic"] .hero-overlay h2 {
 body[data-theme="gothic"] .section-title,
 body[data-theme="gothic"] #details h2,
 body[data-theme="gothic"] #dressCode h2,
+body[data-theme="gothic"] #schedules h2,
 body[data-theme="gothic"] .story-card h2,
 body[data-theme="gothic"] .activities h2,
 body[data-theme="gothic"] #giftTitle,
@@ -181,6 +183,7 @@ body[data-theme="gothic"][data-title-font="handwritten"] .hero-overlay h2,
 body[data-theme="gothic"][data-title-font="handwritten"] .section-title,
 body[data-theme="gothic"][data-title-font="handwritten"] #details h2,
 body[data-theme="gothic"][data-title-font="handwritten"] #dressCode h2,
+body[data-theme="gothic"][data-title-font="handwritten"] #schedules h2,
 body[data-theme="gothic"][data-title-font="handwritten"] .story-card h2,
 body[data-theme="gothic"][data-title-font="handwritten"] .activities h2,
 body[data-theme="gothic"][data-title-font="handwritten"] #giftTitle,
@@ -467,6 +470,7 @@ LAYOUT
 
 #details,
 #dressCode,
+#schedules,
 #activities {
 
   display: none;

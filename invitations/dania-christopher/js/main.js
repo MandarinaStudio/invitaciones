@@ -21,7 +21,7 @@ function setSectionBackgrounds() {
 
   document
     .querySelectorAll(
-      "#welcome, #hero, #story, #image1, #details, #dressCode, #activities, #rsvp, #image2, #gallery, #gift, #eventFooter",
+      "#welcome, #hero, #story, #image1, #details, #dressCode, #schedules, #activities, #rsvp, #image2, #gallery, #gift, #eventFooter",
     )
     .forEach((section) => {
       const image = backgrounds[section.id] || invitation.background;
@@ -247,7 +247,7 @@ function enterInvitation() {
     document.getElementById("welcome").style.display = "none";
     document.body.classList.remove("lock");
 
-    ["story", "image1", "details", "dressCode", "activities", "rsvp", "image2", "gallery", "gift", "eventFooter"].forEach((id) => {
+    ["story", "image1", "details",  "dressCode", "schedules", "activities", "rsvp", "image2", "gallery", "gift", "eventFooter"].forEach((id) => {
       const section = document.getElementById(id);
       if (section) section.style.display = "block";
     });
@@ -304,6 +304,12 @@ async function init() {
     renderVenues();
   } else hideSection("details");
 
+   if (sectionEnabled("schedules")) {
+    setText("schedulesTitle", invitation.schedules.sectionTitle);
+    setText("schedulesSubtitle", invitation.schedules.title);
+    setText("schedulesDescription", invitation.schedules.description);
+  } else hideSection("schedules");
+
   if (sectionEnabled("dressCode")) {
     setText("dressCodeTitle", invitation.dressCode.sectionTitle);
     setText("dressTitle", invitation.dressCode.title);
@@ -315,6 +321,7 @@ async function init() {
 
   if (sectionEnabled("gift")) {
     setText("giftTitle", invitation.gift.sectionTitle);
+    setText("giftHead", invitation.gift.sectionHead);
     setText("giftSubtitle", invitation.gift.subtitle);
     const button = document.getElementById("giftButton");
     if (invitation.gift.buttonText && invitation.gift.url) {
