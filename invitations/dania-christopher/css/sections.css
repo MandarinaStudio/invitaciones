@@ -9,7 +9,7 @@ SECCIONES
 
     display:none;
 
-    padding:100px 0;
+    padding:50px 0;
 
     position:relative;
 
@@ -218,7 +218,7 @@ RSVP
 
     display:none;
 
-    padding:100px 0;
+    padding:50px 0;
 
 }
 
@@ -308,7 +308,7 @@ GALLERY
 
     display:none;
 
-    padding:100px 0;
+    padding:50px 0;
 
 }
 
@@ -406,7 +406,7 @@ GIFT
 
     display:none;
 
-    padding:100px 0;
+    padding:50px 0;
 
 }
 /*==================================
@@ -417,7 +417,7 @@ STORY
 
     display:none;
 
-    padding:100px 0;
+    padding:50px 0;
 
 }
 
@@ -448,7 +448,7 @@ STORY
   justify-content: center;
   align-items: center;
     display:block;
-     max-width:200px;
+     max-width:100px;
     margin: 10px auto 20px auto;
 
 }
