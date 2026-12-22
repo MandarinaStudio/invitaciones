@@ -17,15 +17,8 @@
   "sectionBackgrounds": {
     "welcome": "cover.jpg",
     "hero": "hero.jpg",
-    "story": "story.jpg",
-    "details": "story.jpg",
-      "schedules": "story.jpg",
-    "dressCode": "story.jpg",
-    "activities": "story.jpg",
-    "rsvp": "story.jpg",
-    "gallery": "story.jpg",
-    "gift": "story.jpg",
-    "eventFooter": "story.jpg"
+    "story": "story.jpg"
+    
   },
 
   "music": "music.mp3",
